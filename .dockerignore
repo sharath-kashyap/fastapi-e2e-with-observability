@@ -1,0 +1,13 @@
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+*.pyc
+*.pyo
+.git
+.hg
+.vscode
+__pycache__
+*.egg-info
